@@ -1,0 +1,26 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: white;
+    background-color: blue;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+  padding: 75px 60px;
+  border-radius: 15px;
+  margin: 30px;
+  text-align: center;
+  
+}
+.btn{
+    color: blue;
+    margin: 15px;
+}
